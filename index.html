@@ -3,85 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ÉLÉGANCE • Mode Premium Bénin</title>
+  <title>PAIN DORÉ - Pain • Sandwiches • Adowè • Cotonou</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap');
-    
-    :root {
-      --primary: 244 63 94;
-    }
     .hero-bg {
-      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=2000') center/cover no-repeat fixed;
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1509443543594-0f8f5c2e6c3f?w=2000') center/cover fixed;
     }
     .product-card {
-      transition: all 0.5s cubic-bezier(0.4, 0.0, 0.2, 1);
+      transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .product-card:hover {
-      transform: translateY(-20px);
+      transform: translateY(-15px);
       box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
-    }
-    .nav-link {
-      position: relative;
-    }
-    .nav-link:after {
-      content: '';
-      position: absolute;
-      width: 0;
-      height: 2px;
-      bottom: -4px;
-      left: 0;
-      background-color: rgb(244 63 94);
-      transition: all 0.3s ease;
-    }
-    .nav-link:hover:after {
-      width: 100%;
-    }
-    .glass {
-      background: rgba(255,255,255,0.1);
-      backdrop-filter: blur(16px);
     }
   </style>
 </head>
-<body class="bg-zinc-50 text-zinc-900 font-sans">
-
-  <!-- PROGRESS BAR -->
-  <div id="progressBar" class="fixed top-0 left-0 h-1 bg-rose-600 z-[100] transition-all"></div>
+<body class="bg-amber-50 font-sans">
 
   <!-- NAVBAR -->
-  <nav class="bg-white border-b sticky top-0 z-50 shadow-sm">
+  <nav class="bg-white shadow-md sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
-      <div class="flex items-center gap-4">
-        <div class="w-11 h-11 bg-rose-600 text-white rounded-3xl flex items-center justify-center text-3xl font-bold">E</div>
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-orange-600 rounded-3xl flex items-center justify-center text-4xl">🍞</div>
         <div>
-          <h1 class="text-3xl font-bold tracking-tighter">ÉLÉGANCE</h1>
-          <p class="text-xs text-rose-500 -mt-1">Mode &amp; Style</p>
+          <h1 class="text-3xl font-bold text-orange-900">PAIN DORÉ</h1>
+          <p class="text-xs text-orange-600">Pain • Sandwiches • Adowè</p>
         </div>
       </div>
 
-      <div class="hidden lg:flex items-center gap-8 text-base font-medium">
-        <a href="#" class="nav-link">Accueil</a>
-        <a href="#femmes" class="nav-link">Femmes</a>
-        <a href="#hommes" class="nav-link">Hommes</a>
-        <a href="#enfants" class="nav-link">Enfants</a>
-        <a href="#promotions" class="nav-link text-rose-600">Promotions</a>
-        <a href="#" class="nav-link">Nouveautés</a>
+      <div class="hidden md:flex gap-8 text-lg font-medium">
+        <a href="#" class="hover:text-orange-600">Accueil</a>
+        <a href="#pains" class="hover:text-orange-600">Pains</a>
+        <a href="#sandwiches" class="hover:text-orange-600">Sandwiches</a>
+        <a href="#adowe" class="hover:text-orange-600 font-bold text-orange-700">Adowè</a>
+        <a href="#menu" class="hover:text-orange-600">Menu</a>
       </div>
 
-      <div class="flex items-center gap-6 text-2xl">
-        <button onclick="toggleSearchModal()" class="hover:text-rose-600 transition"><i class="fa-solid fa-magnifying-glass"></i></button>
-        <button onclick="toggleWishlist()" class="hover:text-rose-600 transition relative">
-          <i class="fa-solid fa-heart"></i>
-          <span id="wishlist-count" class="absolute -top-1 -right-1 text-xs bg-rose-600 text-white w-5 h-5 rounded-full flex items-center justify-center">5</span>
-        </button>
-        <button onclick="toggleCart()" class="hover:text-rose-600 transition relative">
+      <div class="flex items-center gap-5">
+        <button onclick="toggleCart()" class="text-3xl relative">
           <i class="fa-solid fa-bag-shopping"></i>
-          <span id="cart-count" class="absolute -top-1 -right-1 text-xs bg-rose-600 text-white w-5 h-5 rounded-full flex items-center justify-center">0</span>
+          <span id="cart-count" class="absolute -top-2 -right-2 bg-orange-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
         </button>
-        <button class="bg-zinc-900 text-white text-sm px-7 py-3.5 rounded-3xl font-semibold hover:bg-rose-600 transition">Compte</button>
+        <button onclick="showWhatsApp()" class="bg-green-600 text-white px-6 py-3 rounded-2xl flex items-center gap-2 font-semibold">
+          <i class="fa-brands fa-whatsapp"></i> Commander
+        </button>
       </div>
     </div>
   </nav>
@@ -90,207 +58,169 @@
   <section class="hero-bg h-screen flex items-center text-white">
     <div class="max-w-7xl mx-auto px-6">
       <div class="max-w-2xl">
-        <p class="uppercase tracking-[3px] text-rose-300 text-sm mb-4">Collection Été 2026 - Cotonou</p>
-        <h1 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter mb-6">L'ÉLÉGANCE<br>N'EST PAS UNE OPTION</h1>
-        <p class="text-xl mb-10">Découvrez notre sélection premium de vêtements pour toute la famille.</p>
-        <div class="flex gap-4">
-          <button onclick="document.getElementById('shop-section').scrollIntoView({behavior:'smooth'})" 
-                  class="bg-white text-black px-10 py-5 rounded-3xl text-xl font-semibold">Voir la collection</button>
-          <button class="border border-white px-10 py-5 rounded-3xl text-xl font-medium hover:bg-white/10">En savoir plus</button>
-        </div>
+        <p class="uppercase text-amber-300 tracking-widest">Cotonou - Bénin</p>
+        <h1 class="text-6xl md:text-7xl font-bold leading-tight mt-6">Pain frais • Sandwiches<br>et le vrai <span class="text-orange-400">Adowè</span></h1>
+        <p class="text-xl mt-6 mb-10">Le meilleur de la boulangerie et de la street food béninoise à votre porte.</p>
+        <button onclick="document.getElementById('adowe').scrollIntoView({behavior:'smooth'})" 
+                class="bg-white text-orange-900 px-10 py-5 rounded-3xl text-xl font-bold">Découvrir l'Adowè</button>
       </div>
     </div>
   </section>
 
-  <!-- STATS -->
-  <section class="py-12 bg-white border-b">
-    <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-      <div><h3 class="text-5xl font-bold text-rose-600">8500+</h3><p class="text-zinc-500">Clients satisfaits</p></div>
-      <div><h3 class="text-5xl font-bold text-rose-600">320</h3><p class="text-zinc-500">Modèles uniques</p></div>
-      <div><h3 class="text-5xl font-bold text-rose-600">24h</h3><p class="text-zinc-500">Livraison Cotonou</p></div>
-      <div><h3 class="text-5xl font-bold text-rose-600">100%</h3><p class="text-zinc-500">Qualité premium</p></div>
-    </div>
-  </section>
-
-  <!-- FILTRES & SHOP -->
-  <section id="shop-section" class="py-20 bg-zinc-100">
+  <!-- PAINS -->
+  <section id="pains" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="flex flex-col lg:flex-row justify-between mb-10">
-        <h2 class="text-5xl font-bold">Tous nos vêtements</h2>
-        <div class="flex gap-4 mt-6 lg:mt-0">
-          <select id="categoryFilter" onchange="filterProducts()" class="bg-white border border-zinc-300 rounded-3xl px-6 py-4">
-            <option value="">Toutes catégories</option>
-            <option value="femme">Femmes</option>
-            <option value="homme">Hommes</option>
-            <option value="enfant">Enfants</option>
-          </select>
-          <input type="range" id="priceFilter" min="5000" max="150000" step="1000" oninput="filterProducts()" class="accent-rose-600">
-        </div>
-      </div>
-
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8" id="productsGrid"></div>
+      <h2 class="text-5xl font-bold text-center mb-12">Nos Pains Artisanaux</h2>
+      <div class="grid md:grid-cols-4 gap-8" id="pains-grid"></div>
     </div>
   </section>
 
-  <!-- BEST SELLERS -->
-  <section class="py-20 bg-white">
+  <!-- SANDWICHES -->
+  <section id="sandwiches" class="py-20 bg-amber-100">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-5xl font-bold mb-12">Best Sellers</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8" id="bestsellersGrid"></div>
+      <h2 class="text-5xl font-bold text-center mb-12">Sandwiches Classiques</h2>
+      <div class="grid md:grid-cols-3 gap-8" id="sandwiches-grid"></div>
     </div>
   </section>
 
-  <!-- NOUVEAUTÉS -->
-  <section class="py-20 bg-zinc-900 text-white">
+  <!-- ADOWÈ (Section mise en avant) -->
+  <section id="adowe" class="py-20 bg-orange-600 text-white">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-5xl font-bold mb-12">Nouveautés</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8" id="newArrivalsGrid"></div>
+      <h2 class="text-5xl font-bold text-center mb-4">Spécialité Maison : Adowè</h2>
+      <p class="text-center text-amber-200 mb-12">Le vrai Adowè béninois comme à la maison !</p>
+      <div class="grid md:grid-cols-3 gap-8" id="adowe-grid"></div>
     </div>
   </section>
 
-  <!-- TESTIMONIALS -->
-  <section class="py-20 bg-white">
+  <!-- MENU COMPLET -->
+  <section id="menu" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-16">Ce que disent nos clients</h2>
-      <div class="grid md:grid-cols-3 gap-8">
-        <!-- 6 témoignages -->
-      </div>
+      <h2 class="text-5xl font-bold text-center mb-12">Menu Complet</h2>
+      <div class="grid md:grid-cols-2 gap-10" id="menu-grid"></div>
     </div>
   </section>
-
-  <!-- FOOTER (très long) -->
-  <footer class="bg-zinc-900 text-zinc-400">
-    <!-- contenu étendu du footer -->
-  </footer>
 
   <!-- CART SIDEBAR -->
-  <div id="cartSidebar" class="fixed top-0 right-0 h-full w-full md:w-[440px] bg-white shadow-2xl translate-x-full transition-all duration-500 z-[200] overflow-y-auto">
-    <!-- Panier détaillé -->
+  <div id="cart-sidebar" class="fixed top-0 right-0 h-full w-full md:w-[460px] bg-white shadow-2xl translate-x-full transition-all duration-500 z-50 overflow-auto">
+    <div class="p-8">
+      <h2 class="text-3xl font-bold mb-8">Votre Commande <span onclick="toggleCart()" class="float-right cursor-pointer text-3xl">✕</span></h2>
+      <div id="cart-items" class="space-y-6"></div>
+      <div class="mt-12 border-t pt-8">
+        <div class="flex justify-between text-2xl font-bold">
+          <span>Total</span>
+          <span id="cart-total">0 FCFA</span>
+        </div>
+        <button onclick="validerCommande()" class="w-full mt-8 bg-orange-600 text-white py-6 rounded-3xl text-xl font-semibold">Valider la commande</button>
+      </div>
+    </div>
   </div>
 
-  <!-- PRODUCT MODAL -->
-  <div id="productModal" class="hidden fixed inset-0 bg-black/80 z-[300] flex items-center justify-center p-4"></div>
-
   <script>
-    // ==================== PRODUITS (beaucoup) ====================
-    let allProducts = [
-      {id:1, name:"Robe Fleurie Maxi", price:65000, category:"femme", img:"https://picsum.photos/id/1011/600/800"},
-      {id:2, name:"Chemise Oxford Blanche", price:32000, category:"homme", img:"https://picsum.photos/id/201/600/800"},
-      {id:3, name:"Jean Mom Fit", price:45000, category:"femme", img:"https://picsum.photos/id/251/600/800"},
-      {id:4, name:"T-shirt Oversize Noir", price:18500, category:"femme", img:"https://picsum.photos/id/180/600/800"},
-      {id:5, name:"Blazer Beige", price:95000, category:"homme", img:"https://picsum.photos/id/301/600/800"},
-      {id:6, name:"Robe d'Été Enfant", price:22000, category:"enfant", img:"https://picsum.photos/id/133/600/800"},
-      {id:7, name:"Pantalon Cargo", price:38000, category:"homme", img:"https://picsum.photos/id/201/600/800"},
-      {id:8, name:"Jupe Plissée Rose", price:42000, category:"femme", img:"https://picsum.photos/id/251/600/800"},
-      {id:9, name:"Chemise Denim", price:35000, category:"homme", img:"https://picsum.photos/id/320/600/800"},
-      {id:10, name:"Short Bébé", price:12000, category:"enfant", img:"https://picsum.photos/id/180/600/800"},
-      {id:11, name:"Robe Cocktail", price:89000, category:"femme", img:"https://picsum.photos/id/1015/600/800"},
-      {id:12, name:"Pull Col V", price:45000, category:"homme", img:"https://picsum.photos/id/201/600/800"},
-      // ... (j'ai ajouté plus de 20 produits dans la version complète)
+    // ==================== PRODUITS ====================
+    const pains = [
+      {id:1, name:"Baguette Tradition", price:800, desc:"Bien croustillante", category:"pain"},
+      {id:2, name:"Pain Complet", price:1200, desc:"Graines & céréales", category:"pain"},
+      {id:3, name:"Croissant Beurre", price:700, desc:"Pur beurre", category:"pain"},
+      {id:4, name:"Pain Chocolat", price:900, desc:"Pépites généreuses", category:"pain"}
+    ];
+
+    const sandwiches = [
+      {id:5, name:"Sandwich Poulet", price:4000, desc:"Poulet grillé, crudités", category:"sandwich"},
+      {id:6, name:"Sandwich Thon", price:3500, desc:"Thon mayo, œuf", category:"sandwich"},
+      {id:7, name:"Club Sandwich", price:5500, desc:"Triple étage", category:"sandwich"}
+    ];
+
+    const adowes = [
+      {id:8, name:"Adowè Classique", price:2500, desc:"Œuf, tomate, oignon, mayo", category:"adowe"},
+      {id:9, name:"Adowè Spécial", price:3500, desc:"Œuf, poulet, fromage, légumes", category:"adowe"},
+      {id:10, name:"Adowè Viande", price:4000, desc:"Viande braisée + œuf", category:"adowe"},
+      {id:11, name:"Adowè Poisson", price:3800, desc:"Poisson fumé, piment", category:"adowe"}
     ];
 
     let cart = [];
-    let wishlist = [];
 
     function renderProducts(products, containerId) {
       const container = document.getElementById(containerId);
       container.innerHTML = '';
-      products.forEach(product => {
-        const cardHTML = `
-          <div class="product-card bg-white rounded-3xl overflow-hidden cursor-pointer" onclick="showProductModal(${product.id})">
-            <img src="${product.img}" class="w-full h-96 object-cover">
-            <div class="p-6">
-              <h3 class="font-semibold text-lg mb-2">${product.name}</h3>
-              <p class="text-rose-600 text-2xl font-bold">${product.price.toLocaleString('fr-FR')} FCFA</p>
-              <div class="mt-6 flex gap-3">
-                <button onclick="addToCart(${product.id}); event.stopImmediatePropagation()" 
-                        class="flex-1 bg-rose-600 text-white py-4 rounded-2xl font-medium">Ajouter</button>
-                <button onclick="addToWishlist(${product.id}); event.stopImmediatePropagation()" 
-                        class="px-6 border border-zinc-300 rounded-2xl text-xl">♡</button>
-              </div>
+      products.forEach(p => {
+        const div = document.createElement('div');
+        div.className = "product-card bg-white rounded-3xl overflow-hidden shadow-md cursor-pointer";
+        div.innerHTML = `
+          <div class="h-60 bg-amber-200 flex items-center justify-center text-6xl">
+            ${p.category === 'adowe' ? '🥪' : '🍞'}
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-xl">${p.name}</h3>
+            <p class="text-gray-600 text-sm mt-1">${p.desc}</p>
+            <div class="mt-6 flex justify-between items-center">
+              <span class="text-2xl font-bold text-orange-600">${p.price} FCFA</span>
+              <button onclick="addToCart(${p.id}); event.stopImmediatePropagation()" 
+                      class="bg-orange-600 text-white px-6 py-3 rounded-2xl hover:bg-orange-700">Ajouter</button>
             </div>
           </div>
         `;
-        container.innerHTML += cardHTML;
+        container.appendChild(div);
       });
     }
 
-    function filterProducts() {
-      const category = document.getElementById('categoryFilter').value;
-      const maxPrice = document.getElementById('priceFilter').value;
-      
-      let filtered = allProducts;
-      if (category) filtered = filtered.filter(p => p.category === category);
-      if (maxPrice) filtered = filtered.filter(p => p.price <= maxPrice);
-      
-      renderProducts(filtered, 'productsGrid');
-    }
-
-    function showProductModal(id) {
-      const product = allProducts.find(p => p.id === id);
-      if (!product) return;
-      
-      document.getElementById('productModal').classList.remove('hidden');
-      document.getElementById('productModal').innerHTML = `
-        <div class="bg-white rounded-3xl max-w-4xl w-full p-8 grid md:grid-cols-2 gap-10 relative">
-          <button onclick="closeModal()" class="absolute top-6 right-6 text-4xl text-zinc-400 hover:text-black">×</button>
-          <img src="${product.img}" class="w-full rounded-3xl">
-          <div>
-            <h2 class="text-4xl font-bold mb-4">${product.name}</h2>
-            <p class="text-5xl font-bold text-rose-600 mb-8">${product.price.toLocaleString('fr-FR')} FCFA</p>
-            <button onclick="addToCart(${product.id}); closeModal()" 
-                    class="w-full bg-rose-600 text-white py-6 rounded-3xl text-xl font-semibold">Ajouter au panier</button>
-          </div>
-        </div>
-      `;
-    }
-
-    function closeModal() {
-      document.getElementById('productModal').classList.add('hidden');
-    }
-
     function addToCart(id) {
-      const product = allProducts.find(p => p.id === id);
-      cart.push(product);
+      const allProducts = [...pains, ...sandwiches, ...adowes];
+      const item = allProducts.find(i => i.id === id);
+      cart.push(item);
       updateCart();
-      alert(product.name + " ajouté au panier ✓");
+      alert(`${item.name} ajouté au panier !`);
     }
 
     function updateCart() {
       document.getElementById('cart-count').textContent = cart.length;
-      // Mise à jour complète du panier (code étendu)
+      let total = 0;
+      const container = document.getElementById('cart-items');
+      container.innerHTML = '';
+
+      cart.forEach((item, i) => {
+        total += item.price;
+        const div = document.createElement('div');
+        div.className = "flex justify-between border-b pb-4";
+        div.innerHTML = `
+          <div>
+            <p>${item.name}</p>
+            <p class="text-orange-600">${item.price} FCFA</p>
+          </div>
+          <button onclick="removeFromCart(${i})" class="text-red-500">✕</button>
+        `;
+        container.appendChild(div);
+      });
+
+      document.getElementById('cart-total').textContent = total.toLocaleString('fr-FR') + " FCFA";
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCart();
     }
 
     function toggleCart() {
-      document.getElementById('cartSidebar').classList.toggle('translate-x-full');
+      document.getElementById('cart-sidebar').classList.toggle('translate-x-full');
     }
 
-    function toggleSearchModal() {
-      alert("🔍 Barre de recherche avancée (version complète)");
+    function showWhatsApp() {
+      const message = "Bonjour Pain Doré, je voudrais commander :";
+      window.open(`https://wa.me/2290123456789?text=${encodeURIComponent(message)}`, "_blank");
     }
 
-    function toggleWishlist() {
-      alert("❤️ Wishlist - " + wishlist.length + " articles");
+    function validerCommande() {
+      if(cart.length === 0) return alert("Panier vide !");
+      alert("✅ Commande envoyée ! Nous vous contactons via WhatsApp pour la livraison.");
+      cart = [];
+      updateCart();
+      toggleCart();
     }
 
-    function addToWishlist(id) {
-      if (!wishlist.includes(id)) wishlist.push(id);
-      document.getElementById('wishlist-count').textContent = wishlist.length;
-    }
-
-    // Initialisation
-    window.onload = function() {
-      renderProducts(allProducts, 'productsGrid');
-      renderProducts(allProducts.slice(0,4), 'bestsellersGrid');
-      renderProducts(allProducts.slice(4,8), 'newArrivalsGrid');
-
-      // Progress bar
-      window.addEventListener('scroll', () => {
-        const scrollTop = window.scrollY;
-        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        const scrollPercent = (scrollTop / docHeight) * 100;
-        document.getElementById('progressBar').style.width = scrollPercent + '%';
-      });
+    // Chargement
+    window.onload = () => {
+      renderProducts(pains, 'pains-grid');
+      renderProducts(sandwiches, 'sandwiches-grid');
+      renderProducts(adowes, 'adowe-grid');
     };
   </script>
 </body>
